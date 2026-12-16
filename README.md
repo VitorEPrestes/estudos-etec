@@ -1,11 +1,11 @@
-# 📚 Estudos ETEC
+# Estudos ETEC
 
 Arquivo dos exercícios e trabalhos que fiz durante o curso técnico na **ETEC de Registro** (2022–2023).
 Cada pasta era um repositório separado; juntei tudo aqui mantendo o **histórico de commits original**.
 
 > São códigos de aprendizado, guardados como registro da minha trajetória, não como projetos finalizados.
 
-## 🗺️ Trajetória
+## Trajetória
 
 | Etapa | Período | O que aprendi |
 |---|---|---|
@@ -16,7 +16,7 @@ Cada pasta era um repositório separado; juntei tudo aqui mantendo o **históric
 | [05 · Python Web](05-python) | set/2023 | Python no desenvolvimento web |
 | [06 · Projeto final](06-projeto-final) | nov–dez/2022 | Landing page para a Feira de Profissões (tema Design Digital) |
 
-## 📂 Conteúdo
+## Conteúdo
 
 <details>
 <summary><b>01 · Git e GitHub</b></summary>
