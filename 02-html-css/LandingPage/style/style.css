@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Saira Extra Condensed', sans-serif;
+}
+
+html,body{
+    height: 100%;
+}
+
+.parent{
+    display: flex;
+}
+
+.sidebar{
+    width: 20%;
+    height: 100%;
+    position: fixed;
+    background-color: rgb(90, 29, 146);
+}
+
+.sidebar-pos{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.img-sidebar{
+    text-align: center;
+}
+
+.img-sidebar .ihgm{
+    width: 60%;
+    border: 8px solid rgb(142, 76, 204);
+    border-radius: 50%;
+}
+
+.bgg{
+    width: 550px;
+    text-align: center;
+}
+
+.menu{
+    margin: 20px 0;
+    text-align: center;
+    position: relative;
+}
+
+.links{
+  font-size: 24px;
+  margin-bottom: 20px;
+  display: block;
+  text-decoration: none;
+  color: aliceblue;
+  position: relative;
+}
+.links::after{
+    content: '';
+    position: absolute;
+    left: 23%;bottom: 0;
+    width: 55%;height: 2px;
+    background-color:blueviolet ;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .5s;
+}
+.links:hover::after{
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.content{
+    background: #f7fafd;
+    position: absolute;
+    left: 20%;
+    width: 80%;
+    height: 100%;
+    overflow-y: auto;
+    padding: 0 3%;
+}
+
+section.desc{
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+section.desc h2{
+    color: #343a40;
+    font-size: 100px;
+}
+section.desc h2 > span,
+section.desc h3 > span
+{
+    color: rgb(77, 28, 122);
+}
+
+section.desc h3{
+    
+    color: #57595c;
+    font-size: 33px;
+}
+
+section.desc p{
+    color: #57595c;
+    font-size: 22px;
+    margin-top: 40px;
+}
+
